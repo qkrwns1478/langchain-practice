@@ -1,4 +1,5 @@
 .ipynb_checkpoints/
 chroma_db_upstage/
+chroma_db/
 .env
 .env.*
